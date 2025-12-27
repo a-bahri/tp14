@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CopilotDiffPersistence">
+    <option name="pendingDiffs">
+      <map>
+        <entry key="$PROJECT_DIR$/README.md">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/README.md" />
+              <option name="originalContent" value="# SOAP Client Android App&#10;&#10;A small Android project demonstrating a SOAP client and a simple UI to display account data.&#10;&#10;&lt;div style=&quot;display:flex; gap:16px; justify-content:center; align-items:flex-start; flex-wrap:wrap&quot;&gt;&#10;  &lt;a href=&quot;screens/screen1.png&quot; target=&quot;_blank&quot; style=&quot;text-align:center&quot;&gt;&#10;    &lt;img src=&quot;screens/screen1.png&quot; alt=&quot;Screen 1&quot; width=&quot;420&quot; style=&quot;border:1px solid #ddd; border-radius:4px&quot;/&gt;&#10;    &lt;div style=&quot;font-size:12px; color:#666; margin-top:6px&quot;&gt;Main screen&lt;/div&gt;&#10;  &lt;/a&gt;&#10;  &lt;a href=&quot;screens/screen2.png&quot; target=&quot;_blank&quot; style=&quot;text-align:center&quot;&gt;&#10;    &lt;img src=&quot;screens/screen2.png&quot; alt=&quot;Screen 2&quot; width=&quot;420&quot; style=&quot;border:1px solid #ddd; border-radius:4px&quot;/&gt;&#10;    &lt;div style=&quot;font-size:12px; color:#666; margin-top:6px&quot;&gt;Popup / details&lt;/div&gt;&#10;  &lt;/a&gt;&#10;&lt;/div&gt;&#10;&#10;" />
+              <option name="updatedContent" value="# SOAP Client Android App&#10;&#10;A small Android project demonstrating a SOAP client and a simple UI to display account data.&#10;&#10;&lt;div style=&quot;display:flex; gap:16px; justify-content:center; align-items:flex-start; flex-wrap:nowrap&quot;&gt;&#10;  &lt;a href=&quot;screens/screen1.png&quot; target=&quot;_blank&quot; style=&quot;text-align:center&quot;&gt;&#10;    &lt;img src=&quot;screens/screen1.png&quot; alt=&quot;Screen 1&quot; width=&quot;352&quot; style=&quot;border:1px solid #ddd; border-radius:4px&quot;/&gt;&#10;    &lt;div style=&quot;font-size:12px; color:#666; margin-top:6px&quot;&gt;Main screen&lt;/div&gt;&#10;  &lt;/a&gt;&#10;  &lt;a href=&quot;screens/screen2.png&quot; target=&quot;_blank&quot; style=&quot;text-align:center&quot;&gt;&#10;    &lt;img src=&quot;screens/screen2.png&quot; alt=&quot;Screen 2&quot; width=&quot;352&quot; style=&quot;border:1px solid #ddd; border-radius:4px&quot;/&gt;&#10;    &lt;div style=&quot;font-size:12px; color:#666; margin-top:6px&quot;&gt;Popup / details&lt;/div&gt;&#10;  &lt;/a&gt;&#10;&lt;/div&gt;&#10;&#10;" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
